@@ -9,12 +9,13 @@ Jogo 2D feito na Unity pelo grupo: Mateus Santana Machado, Arthur Garcez de Mora
 3. Abra a cena `Assets/Scenes/Menu` e aperte **Play**.
 
 ## Controles
+Para movimentar a nave, utilize as teclas W, A, S e D ou as setas do teclado, permitindo que você se desloque em todas as direções durante a partida.
 
-| Tecla | Ação |
-|-------|------|
-| WASD ou setas | Mover a nave |
-| Espaço (segurar) | Atirar |
-| Shift | Teleporte curto (recarga de 5 segundos) |
+Para atacar os inimigos, basta segurar a tecla Espaço, fazendo com que a nave dispare continuamente enquanto a tecla estiver pressionada.
+
+Além disso, o jogador pode utilizar a habilidade de teleporte curto, pressionando a tecla Shift. Essa habilidade permite realizar um deslocamento rápido para escapar de ataques ou evitar obstáculos. Porém, após utilizá-la, será necessário aguardar 5 segundos para que ela esteja disponível novamente.
+
+
 
 ## Como funciona
 
