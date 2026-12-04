@@ -25,7 +25,3 @@ Sobreviva aos meteoros até o portal carregar. Quando aparecer **PORTAL PRONTO!*
 Os scripts do jogo estão em `Assets/Scripts`. A pasta `Assets/Editor` tem os testes e um gerador que montou as cenas, os prefabs e as imagens.
 
 Para trocar uma imagem, basta substituir o arquivo em `Assets/Sprites` mantendo o mesmo nome. Os valores das fases (tempo do portal, quantidade e velocidade dos meteoros) ficam no prefab `Assets/Prefabs/GameManager`, e dá pra mudar pelo Inspector.
-
-**Atenção:** o menu **Space Escape → Gerar Projeto** apaga e recria todas as cenas, prefabs e imagens. Use só se quiser voltar o projeto ao estado original.
-
-Dica: no Windows, apertar Shift 5 vezes seguidas abre a janela de "Teclas de Aderência". Se ela aparecer, clique em "Não".
